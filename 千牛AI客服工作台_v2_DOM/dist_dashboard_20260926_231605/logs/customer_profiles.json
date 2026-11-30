@@ -1,0 +1,14 @@
+{
+  "李涛lt99": {
+    "customer_id": "李涛lt99",
+    "intents": [
+      "产品咨询",
+      "库存发货",
+      "技术排错"
+    ],
+    "tags": [],
+    "last_question": "李涛lt99 2026-9-26 23:18:31 直流电机驱动器 艾思控 AQMD4820 NS-B3 调速器/驱... 月销1 ¥420.0 ¥420:0 https://h5.m.taobao.com/awp/co...",
+    "message_count": 1,
+    "updated_at": "2026-09-26 23:18:37"
+  }
+}

@@ -1,0 +1,22 @@
+{"ts": "2026-09-26 22:42:08", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:10", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:14", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:27", "customer_id": "李涛lt99", "question": "你好", "reply": "您好，欢迎咨询成都爱控电子，请问您想了解产品、库存、价格、发货还是售后？", "status": "SENT", "error_code": "", "elapsed": 7.854}
+{"ts": "2026-09-26 22:42:33", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:35", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:37", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:42:50", "customer_id": "李涛lt99", "question": "有多少库存？", "reply": "亲，主力型号现货充足，付款后当天或次日发货；个别定制型号需要3到5天备货。", "status": "SENT", "error_code": "", "elapsed": 7.84}
+{"ts": "2026-09-26 22:42:55", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:08", "customer_id": "李涛lt99", "question": "这个产品有什么效果？", "reply": "我们主要提供电子控制器、USB转CAN转换器、CAN总线调试适配器及相关工业电子产品，具体型号可以发我帮您确认。", "status": "SENT", "error_code": "", "elapsed": 8.244}
+{"ts": "2026-09-26 22:43:13", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:27", "customer_id": "李涛lt99", "question": "你把具体型号发给我。", "reply": "型号命名一般=系列+功率/电流+接口类型，例如AC-DRV-24V-5A-CAN表示24V/5A带CAN通信的驱动器，发型号我帮您解读。", "status": "SENT", "error_code": "", "elapsed": 8.01}
+{"ts": "2026-09-26 22:43:32", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:35", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:37", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:39", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:42", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:44", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:46", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:49", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:51", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}
+{"ts": "2026-09-26 22:43:57", "customer_id": "李涛lt99", "status": "skip", "reason": "last_message_not_buyer"}

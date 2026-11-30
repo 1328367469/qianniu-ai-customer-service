@@ -1,0 +1,12 @@
+{
+  "李涛lt99": {
+    "customer_id": "李涛lt99",
+    "intents": [
+      "产品咨询"
+    ],
+    "tags": [],
+    "last_question": "https://h5.m.taobao.com/awp/co...",
+    "message_count": 3,
+    "updated_at": "2026-09-26 23:02:16"
+  }
+}

@@ -1,0 +1,6 @@
+playwright>=1.45
+rapidfuzz>=3.9
+pydantic>=2.7
+python-dotenv>=1.0
+requests>=2.32
+# 图片消息按需安装：paddleocr>=2.7,paddlepaddle>=2.6

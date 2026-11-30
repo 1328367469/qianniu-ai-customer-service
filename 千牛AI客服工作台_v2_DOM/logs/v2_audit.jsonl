@@ -1,0 +1,114 @@
+{"ts": "2026-09-26 23:27:43", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:27:49", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:27:54", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:12", "customer_id": "李涛lt99", "question": "月销0 ¥240.0 ¥240.0\nhttps://h5.m.taobao.com/awp/co...", "reply": "您好，链接详情这边暂时读取不到，麻烦您把商品型号或截图发我一下，我帮您核对库存和适用场景～", "status": "SENT", "error_code": "", "elapsed": 11.92}
+{"ts": "2026-09-26 23:28:16", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:20", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:23", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:25", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:30", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:34", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:39", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:42", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:46", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:51", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:56", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:28:58", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:03", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:05", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:10", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:26", "customer_id": "李涛lt99", "question": "【淘宝】7天无理由退货 https://e.tb.cn/h.8E9uN9a0e3Z7qcO?tk=kPWOTmEXEl tG-#22>ID「拷贝链接」点击链接直接打开 或者 淘宝搜索直接打开", "reply": "您好，链接这边暂时读取不到具体商品信息，麻烦您把商品型号或截图发我一下，我帮您核对库存和适用场景~", "status": "SENT", "error_code": "", "elapsed": 11.377}
+{"ts": "2026-09-26 23:29:32", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:38", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:41", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:29:47", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:44:05", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:44:12", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-26 23:44:29", "customer_id": "李涛lt99", "question": "艾思控 AQMD4820 NS-B3 调速器/驱...", "reply": "您好，看到您发的是艾思控 AQMD4820 NS-B3 调速器，我这边先帮您核对下库存和发货情况，稍等~", "status": "SENT", "error_code": "", "elapsed": 12.027}
+{"ts": "2026-09-26 23:44:47", "customer_id": "李涛lt99", "question": "这个产品有没有货?", "reply": "您好，您咨询的这款艾思控 AQMD4820 NS-B3 调速器，我这边正在帮您核对库存和发货情况，稍等一下哈~", "status": "SENT", "error_code": "", "elapsed": 13.643}
+{"ts": "2026-09-26 23:45:08", "customer_id": "李涛lt99", "question": "这个产品有没有货?", "reply": "您好，您咨询的艾思控 AQMD4820 NS-B3 调速器，我这边正在帮您核对库存和发货情况，稍等一下哈~", "status": "SENT", "error_code": "", "elapsed": 14.827}
+{"ts": "2026-09-26 23:45:27", "customer_id": "李涛lt99", "question": "这个产品有没有货?", "reply": "您好，您咨询的这款艾思控 AQMD4820 NS-B3 调速器，我这边还在帮您核对库存和发货情况，暂时没法直接确认，麻烦您稍等一下哈~", "status": "FAILED_LOCKED", "error_code": "SEND-VERIFY-001", "elapsed": 12.869}
+{"ts": "2026-09-26 23:45:47", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问讯。", "reply": "您好，这款艾思控 AQMD4820 NS-B3 调速器的具体库存数量我这边还在核对，暂时没法直接给您准确数字，麻烦您稍等一下哈~", "status": "FAILED_LOCKED", "error_code": "SEND-VERIFY-001", "elapsed": 10.753}
+{"ts": "2026-09-26 23:58:46", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问候。", "reply": "您好，这款艾思控 AQMD4820 NS-B3 调速器的具体库存数量我这边还在核对，暂时没法直接给您准确数字，麻烦您稍等一下哈~", "status": "SENT", "error_code": "", "elapsed": 13.048}
+{"ts": "2026-09-26 23:58:51", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问候。", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:58:55", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问候。", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:14", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "reply": "您好，您问的是艾思控 AQMD4820 NS-B3 这款调速器对吧？它的具体功能和适用产品范围，我这边正在帮您核对详情，稍等一下哈，确认后马上回复您～", "status": "SENT", "error_code": "", "elapsed": 13.219}
+{"ts": "2026-09-26 23:59:19", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:22", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:26", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:29", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:31", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:34", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:38", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:41", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:43", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:46", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:53", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:55", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-26 23:59:58", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-27 00:00:01", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-27 00:00:04", "customer_id": "李涛lt99", "question": "他有什么功能，能应用到什么产品？", "status": "skip", "reason": "duplicate_question_cooldown"}
+{"ts": "2026-09-27 00:00:25", "customer_id": "李涛lt99", "question": "我要咨询这笔订单", "reply": "您好，请问您想咨询这笔订单的哪方面呢？比如发货、售后还是产品问题，您说一下，我帮您看～", "status": "SENT", "error_code": "", "elapsed": 14.759}
+{"ts": "2026-09-27 00:00:48", "customer_id": "李涛lt99", "question": "这个订单能改地址吗？", "reply": "您好，麻烦提供一下订单号，我帮您核对是否还能修改地址。", "status": "SENT", "error_code": "", "elapsed": 17.007}
+{"ts": "2026-09-27 00:00:54", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:15", "customer_id": "李涛lt99", "question": "您好，麻烦提供一下订单号，我帮您核对是否还能修改地址。", "reply": "您好，麻烦把订单号发我一下，我帮您核对是否还能修改地址~", "status": "SENT", "error_code": "", "elapsed": 15.045}
+{"ts": "2026-09-27 00:01:21", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:24", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:27", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:30", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:34", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:42", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:01:45", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:32:56", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:32:59", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:02", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:08", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:14", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:20", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:26", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:32", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:37", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:33:44", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:34:05", "customer_id": "李涛lt99", "question": "我帮您看~", "reply": "您好，这句像是误发啦～您是要咨询哪款商品，还是需要核对订单/售后呢？把订单号或商品型号发我，我帮您看。", "status": "SENT", "error_code": "", "elapsed": 15.273}
+{"ts": "2026-09-27 00:34:11", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:34:17", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:34:37", "customer_id": "李涛lt99", "question": "你好", "reply": "您好，请问您是要咨询哪款商品，还是需要核对订单/售后呢？把订单号或商品型号发我，我帮您看。", "status": "SENT", "error_code": "", "elapsed": 14.484}
+{"ts": "2026-09-27 00:34:42", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:34:46", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:35:06", "customer_id": "李涛lt99", "question": "我想问问这款产品。适用于什么环境？", "reply": "您好，麻烦把商品链接或型号发我一下，我先核对具体是哪款，再帮您确认适用环境。", "status": "SENT", "error_code": "", "elapsed": 14.907}
+{"ts": "2026-09-27 00:35:29", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问候。", "reply": "您好，具体库存数量我这边需要先核对一下，确认后回复您。您方便把商品链接或型号发我吗？", "status": "SENT", "error_code": "", "elapsed": 16.954}
+{"ts": "2026-09-27 00:35:35", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:35:38", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:35:41", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:35:45", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:35:48", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 00:36:08", "customer_id": "李涛lt99", "question": "https://h5.m.taobao.com/awp/co... USB转CAN转换器, USB-CAN双通道... 月销0 ¥240.0 ¥240.0", "reply": "您好，链接我这边暂时没法直接读取详情，麻烦您把具体型号或商品截图发我一下，我先帮您核对这款USB转CAN转换器的信息。", "status": "FAILED_LOCKED", "error_code": "SEND-VERIFY-001", "elapsed": 14.071}
+{"ts": "2026-09-27 00:36:34", "customer_id": "李涛lt99", "question": "用户询问具体库存数量，客服表示库存足够但未提供具体数字，用户再次确认并问候。", "reply": "您好，具体库存数量我这边需要先帮您核对一下，确认后回复您。您方便把商品型号或截图发我一下吗？", "status": "FAILED_LOCKED", "error_code": "SEND-VERIFY-001", "elapsed": 16.348}
+{"ts": "2026-09-27 01:19:54", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:19:57", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:00", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:04", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:07", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:10", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:13", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:17", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:20", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:43", "customer_id": "李涛lt99", "question": "您好，具体库存数量我这边需要先帮您核对一下，确认后回复您。您方便把商品型号或截图发我一下吗？", "reply": "您好，库存数量我这边需要先帮您核对一下，确认后回复您。麻烦您把商品型号或截图发我一下，我这边先帮您查这款USB转CAN转换器的库存。", "status": "SENT", "error_code": "", "elapsed": 17.126}
+{"ts": "2026-09-27 01:20:48", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:52", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:20:55", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:21:18", "customer_id": "李涛lt99", "question": "您好，库存数量我这边需要先帮您核对一下，确认后回复您。麻烦您把商品型号或截图发我一下，我这边先帮您查这款USB转CAN转换器的库存。", "reply": "您好，麻烦把商品型号或截图发我一下，我这边先帮您核对这款USB转CAN转换器的库存。", "status": "SENT", "error_code": "", "elapsed": 17.047}
+{"ts": "2026-09-27 01:21:41", "customer_id": "李涛lt99", "question": "我要咨询这个规格的商品", "reply": "您好，麻烦把商品型号或截图发我一下，我这边先帮您核对这款USB转CAN转换器的库存。", "status": "SENT", "error_code": "", "elapsed": 17.651}
+{"ts": "2026-09-27 01:21:46", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:21:50", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:21:53", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:21:57", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:01", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:04", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:08", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:14", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:18", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:22", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:26", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:30", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
+{"ts": "2026-09-27 01:22:37", "customer_id": "李涛lt99", "status": "skip", "reason": "buyer_question_resolved"}
